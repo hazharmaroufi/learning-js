@@ -24,6 +24,13 @@ const products = [
     category: "Vegetables"
   },
 ]
+
+console.log(products[1].name);
+console.log(products.length);
+console.log(products[products.length - 1].price);
+
+
+
 products.push(
   {
     name: "Garlic",
@@ -37,3 +44,22 @@ console.log(products[1].name);
 console.log(products.length);
 console.log(products[products.length - 1].price);
 
+
+const removedProduct = products.pop()
+
+console.log("removedProduct:", removedProduct.name)
+console.log(products[1].name);
+console.log(products.length);
+console.log(products[products.length - 1].price);
+
+const firstProduct = products.shift();
+console.log(firstProduct.name);
+console.log(products[0].name);
+
+const unshiftedLength = products.unshift(firstProduct)
+console.log(unshiftedLength);
+
+
+for (const product of products) {
+  console.log(product.name);
+}
