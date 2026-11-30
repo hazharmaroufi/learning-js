@@ -88,5 +88,5 @@ console.log(productNotInStock.name)
 const mango = products.find((product) => product.name === "Mango")
 console.log(mango)
 
-console.log(productNames.includes("Apple"))s
+console.log(productNames.includes("Apple"))
 console.log(productNames.includes("Mango"))
