@@ -36,7 +36,7 @@ products.push(
     name: "Garlic",
     price: 45000,
     inStock: true,
-    category: "vegetables"
+    category: "Vegetables"
 
   })
 
@@ -70,13 +70,23 @@ products.forEach((product) => {
 })
 
 const productNames = products.map((product) => {
-  return (product.name)
+  return product.name
 })
 
 // console.log(productNames)
 
 const inStockProducts = products.filter((product) => {
-  return (product.inStock == true)
+  return product.inStock
 })
 
-console.log(inStockProducts)
+// console.log(inStockProducts)
+
+
+const productNotInStock = products.find((product) => !product.inStock)
+console.log(productNotInStock.name)
+
+const mango = products.find((product) => product.name === "Mango")
+console.log(mango)
+
+console.log(productNames.includes("Apple"))s
+console.log(productNames.includes("Mango"))
